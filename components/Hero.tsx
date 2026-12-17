@@ -123,10 +123,7 @@ export function Hero() {
           </div>
         </div>
         <div className="trip-controls">
-          <div className="spread">
-            <span>Drag to spin &nbsp; · &nbsp; Tap to pulse</span>
-            {toggle}
-          </div>
+          <div className="flex justify-end">{toggle}</div>
           <div className="milestones">
             {steps.map((s, i) => (
               <button key={s[0]} aria-pressed={index === i} onClick={() => stage(i)}>

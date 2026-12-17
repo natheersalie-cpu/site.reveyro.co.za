@@ -167,7 +167,6 @@
   border-top: 1px solid var(--edge);
   padding-right: 24px;
 }
-.trip-controls > .spread,
 .motion-toggle {
   color: #acbed9;
   font-size: 14px;
@@ -413,7 +412,6 @@
   .trip-controls {
     padding: 0;
   }
-  .trip-controls > .spread,
   .motion-toggle {
     font-size: 12px;
   }
