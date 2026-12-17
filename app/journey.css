@@ -1,0 +1,523 @@
+.journey,
+.site-top {
+  --blue: #6ae5ff;
+  --edge: #293d5b;
+  --gutter: max(5.5vw, calc((100vw - 1420px) / 2));
+  font-family: var(--font-ui), system-ui, sans-serif;
+  color: #f3f6ff;
+}
+.site-top {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 45;
+  background: #040c1dee;
+  backdrop-filter: blur(18px);
+}
+.site-header,
+.site-brand,
+.site-access,
+.site-links,
+.site-pill,
+.trip-actions,
+.spread {
+  display: flex;
+  align-items: center;
+}
+.site-header,
+.spread {
+  justify-content: space-between;
+}
+.site-header {
+  margin: 0 var(--gutter);
+  height: 88px;
+  border-bottom: 1px solid var(--edge);
+  font-weight: 500;
+}
+.site-brand {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -1.2px;
+  gap: 10px;
+}
+.site-links {
+  gap: clamp(20px, 2.25vw, 40px);
+}
+.site-access {
+  gap: 20px;
+}
+.site-links a:hover,
+.site-links [aria-current],
+.signin:hover,
+.journey h1 span,
+.amounts,
+.reset,
+.motion-toggle:hover {
+  color: var(--blue);
+}
+.site-pill {
+  border: 1px solid #405475;
+  border-radius: 40px;
+  min-height: 48px;
+  padding: 0 22px;
+  justify-content: center;
+  white-space: nowrap;
+  font-weight: 600;
+  transition:
+    box-shadow 0.2s,
+    border-color 0.2s;
+}
+.site-pill:hover {
+  border-color: var(--blue);
+}
+.site-pill.bright {
+  background: var(--blue);
+  color: #041225;
+  border-color: transparent;
+}
+.bright:hover {
+  box-shadow: 0 0 22px #4cdcfd47;
+}
+.menu-btn,
+#mobile-menu {
+  display: none;
+}
+.journey button,
+.site-top button {
+  cursor: pointer;
+}
+.journey :focus-visible,
+.site-top :focus-visible {
+  outline: 3px solid #ffcb80;
+  outline-offset: 4px;
+}
+.journey {
+  background: linear-gradient(#040c1d 70%, var(--color-bg));
+  font-size: 17px;
+}
+.trip {
+  background:
+    radial-gradient(ellipse 46% 65% at 73% 44%, #061f46, transparent),
+    linear-gradient(135deg, #040e21, #030716 70%);
+  padding: 88px var(--gutter) 22px;
+  overflow: hidden;
+}
+.trip-layout {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  align-items: center;
+  min-height: clamp(505px, calc(100svh - 266px), 820px);
+}
+.trip-story {
+  z-index: 1;
+  padding: 28px 0;
+}
+.trip-label {
+  font:
+    14px var(--font-mono-ff),
+    monospace;
+  text-transform: uppercase;
+  letter-spacing: 1.6px;
+  color: var(--blue);
+}
+.trip h1 {
+  font-size: clamp(49px, 5.45vw, 88px);
+  font-weight: 600;
+  line-height: 1.04;
+  letter-spacing: -0.06em;
+  margin: 24px 0;
+}
+.journey p {
+  color: #b6c8e4;
+  line-height: 1.5;
+  font-size: clamp(18px, 1.44vw, 22px);
+}
+.trip-story p {
+  max-width: 508px;
+}
+.trip-actions {
+  gap: 16px;
+  margin-top: 33px;
+  flex-wrap: wrap;
+}
+.trip-actions .site-pill {
+  min-height: 54px;
+  padding-inline: 24px;
+}
+.orb-space {
+  position: relative;
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+}
+.orb-space canvas {
+  position: absolute;
+  width: clamp(465px, min(52vw, calc(100svh - 209px)), 810px);
+  max-width: 113%;
+  height: auto;
+  aspect-ratio: 1;
+  cursor: grab;
+  touch-action: pan-y;
+}
+.orb-space canvas:active {
+  cursor: grabbing;
+}
+.trip-controls {
+  position: relative;
+  z-index: 1;
+  border-top: 1px solid var(--edge);
+  padding-right: 24px;
+}
+.trip-controls > .spread,
+.motion-toggle {
+  color: #acbed9;
+  font-size: 14px;
+  min-height: 48px;
+}
+.milestones {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.milestones button {
+  text-align: left;
+  position: relative;
+  border-top: 2px solid var(--edge);
+  padding: 12px 0;
+  color: #b5c9e2;
+}
+.milestones button:hover,
+.milestones button[aria-pressed="true"] {
+  border-color: var(--blue);
+  color: white;
+  background: linear-gradient(#0c487a48, transparent);
+}
+.milestones button[aria-pressed="true"]:before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 14px 3px #13d9ff;
+}
+.milestones span {
+  font: 14px var(--font-mono-ff);
+  margin-right: 10px;
+  color: var(--blue);
+}
+.milestones strong {
+  display: block;
+  font-size: 26px;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+}
+.sample {
+  margin: auto;
+  max-width: 1360px;
+  padding: 94px 5.5vw 35px;
+  scroll-margin-top: 75px;
+}
+.sample h2 {
+  font-size: clamp(32px, 3.6vw, 55px);
+  letter-spacing: -0.05em;
+  line-height: 1.09;
+  margin: 18px 0;
+  font-weight: 600;
+  scroll-margin-top: 120px;
+}
+.sample-panels {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr;
+  gap: 20px;
+  margin: 32px 0;
+}
+.example-panel {
+  background: #0c192e;
+  border: 1px solid var(--edge);
+  border-radius: 18px;
+  padding: 20px 26px;
+  position: relative;
+}
+.example-panel:first-child:before {
+  content: "";
+  height: 2px;
+  position: absolute;
+  top: 0;
+  left: 10%;
+  width: 80%;
+  background: linear-gradient(90deg, transparent, #48cfff, #4effbd, transparent);
+}
+.example-panel h3,
+.example-panel label {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+.money-flow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 180px;
+  position: relative;
+  font-size: 15px;
+  color: #b3c4de;
+}
+.money-flow strong {
+  display: block;
+  font-size: clamp(20px, 1.67vw, 28px);
+  color: white;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+.money-flow canvas {
+  position: absolute;
+  width: 53%;
+  height: 100%;
+  left: 22%;
+}
+.flow-end {
+  text-align: right;
+  display: grid;
+  gap: 26px;
+}
+.flow-end strong {
+  color: #64ffd1;
+}
+.flow-end > div + div strong {
+  color: #ffc377;
+}
+.sample-total {
+  border-top: 1px solid var(--edge);
+  padding-top: 17px;
+  color: #b6c8e4;
+}
+.sample-total output {
+  font-weight: 600;
+  color: white;
+}
+.example-amount {
+  display: block;
+  margin-top: 18px;
+  font-size: 38px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+.example-panel input {
+  width: 100%;
+  height: 38px;
+  cursor: pointer;
+  accent-color: var(--blue);
+}
+.example-panel button {
+  font-size: 15px;
+  min-height: 44px;
+}
+.example-panel p {
+  font-size: 14px;
+  margin-top: 16px;
+}
+@media (max-width: 1080px) {
+  .site-links,
+  .signin {
+    display: none;
+  }
+  .menu-btn {
+    display: block;
+    font-size: 23px;
+    width: 42px;
+    height: 46px;
+  }
+  #mobile-menu:not([hidden]) {
+    display: grid;
+    background: #081629;
+    border-bottom: 1px solid var(--edge);
+    padding: 10px var(--gutter) 18px;
+  }
+  #mobile-menu a {
+    padding: 13px 0;
+  }
+  .sample-panels {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 800px) {
+  .site-header {
+    height: 70px;
+  }
+  .site-brand {
+    font-size: 22px;
+    gap: 6px;
+  }
+  .site-brand img {
+    width: 34px;
+  }
+  .site-access {
+    gap: 6px;
+  }
+  .site-header .site-pill {
+    font-size: 14px;
+    padding: 0 13px;
+    min-height: 42px;
+  }
+  .trip {
+    padding-top: 70px;
+  }
+  .trip-layout {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .trip-story {
+    padding: 39px 0 0;
+  }
+  .trip-label {
+    font-size: 12px;
+  }
+  .trip h1 {
+    font-size: clamp(41px, 10.2vw, 67px);
+    margin: 16px 0;
+  }
+  .trip-story p {
+    font-size: 17px;
+  }
+  .trip-actions {
+    gap: 10px;
+    margin-top: 23px;
+  }
+  .trip-actions .site-pill {
+    min-height: 46px;
+    padding: 0 15px;
+    font-size: 15px;
+  }
+  .orb-space {
+    height: min(88vw, 520px);
+  }
+  .orb-space canvas {
+    width: min(99vw, 560px);
+  }
+  .milestones {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .milestones button {
+    font-size: 14px;
+  }
+  .milestones strong {
+    font-size: 21px;
+  }
+  .milestones span {
+    font-size: 12px;
+    margin-right: 6px;
+  }
+  .trip-controls {
+    padding: 0;
+  }
+  .trip-controls > .spread,
+  .motion-toggle {
+    font-size: 12px;
+  }
+  .sample {
+    padding-top: 64px;
+  }
+  .sample h2 {
+    scroll-margin-top: 91px;
+  }
+  .example-panel {
+    padding: 16px;
+  }
+  .example-panel > .spread {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .money-flow {
+    height: 160px;
+    font-size: 13px;
+  }
+  .money-flow strong {
+    font-size: 17px;
+  }
+  .money-flow canvas {
+    width: 48%;
+    left: 25%;
+  }
+  .sample-total {
+    font-size: 15px;
+  }
+}
+@media (max-width: 390px) {
+  .site-header .site-pill,
+  .trip-actions .site-pill {
+    font-size: 13px;
+    padding-inline: 10px;
+  }
+  .site-brand {
+    font-size: 19px;
+  }
+  .site-brand img {
+    width: 29px;
+  }
+  .site-access {
+    gap: 0;
+  }
+  .money-flow strong {
+    font-size: 15px;
+  }
+  .milestones button {
+    font-size: 13px;
+  }
+}
+.site-whatsapp {
+  z-index: 46;
+}
+@media (max-width: 1080px) {
+  .site-whatsapp {
+    top: 24px;
+    bottom: auto;
+    right: calc(5.5vw + 46px);
+    width: 40px;
+    height: 40px;
+    box-shadow: none;
+  }
+  .site-whatsapp svg {
+    width: 24px;
+    height: 24px;
+  }
+  .site-whatsapp .radar-ping {
+    display: none;
+  }
+  .site-access {
+    gap: 0;
+  }
+  .site-access .menu-btn {
+    margin-left: 52px;
+  }
+}
+@media (max-width: 800px) {
+  .site-whatsapp {
+    top: 15px;
+  }
+}
+@media (max-width: 410px) {
+  .site-header .site-pill {
+    font-size: 12px;
+    padding: 0 9px;
+  }
+  .site-brand {
+    font-size: 18px;
+    gap: 4px;
+  }
+  .site-brand img {
+    width: 28px;
+  }
+}
+@media (max-width: 350px) {
+  .site-brand {
+    font-size: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

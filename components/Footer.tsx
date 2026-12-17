@@ -4,9 +4,8 @@ import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 
 const footerLinks = [
   { href: "/", label: "Home" },
-  { href: "/pricing", label: "Pricing" },
   { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
+  { href: "/contact", label: "Contact us for pricing" },
 ];
 
 /**
@@ -37,7 +36,7 @@ export function Footer() {
             </div>
 
             {/* Links */}
-            <div className="flex gap-6">
+            <div className="flex flex-wrap justify-center gap-x-5 gap-y-2">
               {footerLinks.map((link) => (
                 <Link
                   key={link.href}

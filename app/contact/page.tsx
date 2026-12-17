@@ -17,10 +17,11 @@ export default function ContactPage() {
 
       <section className="section">
         <div className="section-eyebrow">CONTACT</div>
-                <h2>Let&apos;s talk.</h2>
+        <h2>Let&apos;s talk.</h2>
         <p className="lede">
-          Have a question, a partnership idea, or just want to see
-                    Reveyro in action? Drop us a line — we&apos;re here to help.
+          For pricing, tell us how many people will use Reveyro and what
+          you need help with. You can also ask a question, request a demo
+          or get in touch about a partnership.
         </p>
 
         <div className="mt-12 grid gap-12 lg:grid-cols-2">

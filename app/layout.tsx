@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Space_Grotesk, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
+import "./journey.css";
 import { ModalProvider } from "@/components/ModalContext";
 import { DemoModal } from "@/components/DemoModal";
 import { ScrollProgress } from "@/components/ScrollProgress";
